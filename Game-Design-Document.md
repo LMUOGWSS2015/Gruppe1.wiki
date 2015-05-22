@@ -22,7 +22,6 @@ Zielgruppe: 16+, Interesse an Horror (Film, Spiel, Literatur)
 
 **Game Mechanics:**
 * _Space_: Zweistöckiges Haus mit begehbaren verbundenen Räumen, die nacheinander erkundet werden können. Haus kann nicht verlassen werden. Grobe Skizzen mit Ideen für einzelne Räume im Anhang.
-![Grundriss](https://docs.google.com/document/d/1ZGh6fDYMltkd3FTANGYSa6viP3tpZADZhf1BLZRA-f0)
 
 
 * _Objects, Attributes, States_: 
@@ -42,7 +41,6 @@ Teilweise das Erscheinen des Monsters
 Jump Scare wenn man die Augen öffnet
 
 * _Regel-/Ablaufdiagramm_:
-![Story Diagramm](https://docs.google.com/drawings/d/1VIV3N77pM_74BTqh97zb8_LgiYS53yew7fDSkPMiZ74/edit?usp=drive_web)
 
 **Story:**
 
@@ -102,7 +100,3 @@ unaufgeräumt
 * leichtes Rauschen/schmutziger Film Effekt (subtil)
 * Taschenlampe
 * Optische Verzerrungen (Brennweitenveränderung suggeriert Schwindelgefühl, Vertigo-Effekt beim Durchlaufen des Gangs)
-
-
-## 5. Anhang:
-![Flur](https://drive.google.com/open?id=1JaOfKpfQMPzBiSUqTScswBbRMKHUky5qNR6PJKLwu60&authuser=0)
