@@ -1,4 +1,5 @@
 ## 1. Game Design Overview:
+![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Assets/Menu/moon_01.jpg)
 
 ­ Spielidee​: First Person Horror Adventure Game mit treibender
 Rahmenhandlung, die zu einem festgelegten Ende führt.
