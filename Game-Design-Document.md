@@ -23,6 +23,7 @@ Zielgruppe: 16+, Interesse an Horror (Film, Spiel, Literatur)
 **Game Mechanics:**
 * _Space_: Zweistöckiges Haus mit begehbaren verbundenen Räumen, die nacheinander erkundet werden können. Haus kann nicht verlassen werden. Grobe Skizzen mit Ideen für einzelne Räume im Anhang.
 
+![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/AufbauLevel.png)
 
 * _Objects, Attributes, States_: 
 Inventar des Hauses: teilweise interaktiv, Interaktion hat stattgefunden oder nicht (z.B.Tür offen/geschlossen)
@@ -41,6 +42,7 @@ Teilweise das Erscheinen des Monsters
 Jump Scare wenn man die Augen öffnet
 
 * _Regel-/Ablaufdiagramm_:
+![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/StoryDiagramm.jpg)
 
 **Story:**
 
