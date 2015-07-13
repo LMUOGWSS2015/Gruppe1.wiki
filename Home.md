@@ -7,7 +7,7 @@ Xaver Loeffelholz, Mai-Anh Nguyen, Bianka Roppelt
 
 **Spielidee:** First Person Horror Adventure Game mit treibender Rahmenhandlung, die zu einem festgelegten Ende führt.
 
-**Key Features:** Mit Hilfe von Eyetracking werden Ereignisse werden ausgelöst beziehungsweise Interaktionen ermöglicht, je nachdem wohin der Spieler blickt. In manchen Situationen hilft es ihm, zu überleben. (Schließt der Spieler die Augen bei feindlicher Annäherung eine Zeit lang, verschwindet der Feind)
+**Key Features:** Mit Hilfe von Eyetracking werden Ereignisse ausgelöst, beziehungsweise Interaktionen ermöglicht, je nachdem wohin der Spieler blickt. In manchen Situationen hilft es ihm zu überleben. (Schließt der Spieler die Augen bei feindlicher Annäherung eine Zeit lang, verschwindet der Feind)
 
 **Genre:** First Person Horror Adventure
 Zielgruppe: 16+, Interesse an Horror (Film, Spiel, Literatur)
@@ -52,9 +52,9 @@ Im Schlafzimmer sieht man sich um, neben dem Bett liegt ihr Handy das blinkt. Ma
 “I had to get out a bit, this place is driving me crazy.”
 Man sieht sich etwas im Schlafzimmer um. Hier wird dem Spieler erklärt, wie er das Monster verschwinden lassen kann. Eine Spinne seilt sich von der Decke ab, der Spieler soll seine Augen schließen. Wenn er sie lang genug geschlossen hält, ist die Spinne verschwunden.
 
-Die geschlossene Zimmertür wird von der Puppe von außen geöffnet und macht dem Spieler deutlich, dass er ihr folgen soll. Der Spieler geht dann auf den Flur. Man fängt an die Wohnung zu erkunden. Dort wird deutlich, dass es ein verschlossenes Zimmer gibt. Im Laufe des Spiels entdeckt der Spieler Hinweise, die im ganzen Haus verteilt sind. Diese Hinweise führen ihn zu dem Schlüssel des verschlossenen Raumes. Während des Spielverlaufs begegnet ihm ein “Monster”, welches ihn töten kann. Der Spieler kann, wie zuvor gelernt, überleben indem er die Augen lang genug geschlossen hält.
+Der Spieler geht dann auf den Flur. Er sieht im Flur eine Puppe vor dem Badezimmer stehen und folgt ihr. Er fängt an die Wohnung zu erkunden. Dort entdeckt er, dass es ein verschlossenes Zimmer gibt. Im Laufe des Spiels entdeckt der Spieler Hinweise, die im ganzen Haus verteilt sind. Diese Hinweise führen ihn zu dem Schlüssel des verschlossenen Raumes. Während des Spielverlaufs begegnet ihm ein “Monster”, welches ihn töten kann. Der Spieler kann, wie zuvor gelernt, überleben indem er die Augen lang genug geschlossen hält.
 
-Nachdem alle Hinweise gesammelt wurden, kann nun die bisher verschlossene Tür geöffnet werden. Beim Hineinkommen sieht man die Puppe am Fensterbrett, dahinter eine Stuhl, mit dem sie hochgeklettert ist. Hinter ihr sieht man die nächtliche Stadt. Man hört aus der Erinnerung der Frau Schreie: “How did you get up there? Be careful! Nooo!” Die Puppe fällt aus dem Fenster. Man erkennt, dass man sich in einem Kinderzimmer befindet, das ehemalige Zimmer des Kindes. Das Licht geht aus und die Tür schließt sich. Kurz Ruhe. Dann hört man draußen wie jemand/etwas die Haustür öffnet und nach oben kommt. Man hört wie es sich der Tür nähert. Wenn möglich könnte man unter der Tür das Licht durchscheinen lassen, man sieht wie jemand dahinter steht. Dann wird effektvoll die Tür geöffnet, und das Monster springt dem Spieler entgegen. Der muss die Augen schließen und warten bis der Herzschlag langsamer wird. Dann hört man eine Stimme “Hey, it’s me, everything is okay.” 
+Nachdem alle Hinweise gesammelt wurden, kann nun die bisher verschlossene Tür geöffnet werden. Beim Hineinkommen sieht man die Puppe am Fensterbrett, dahinter eine Stuhl, mit dem sie hochgeklettert ist. Hinter ihr sieht man die nächtliche Stadt. Die Puppe fällt aus dem Fenster und man hört ein Kindergeschrei. Man erkennt, dass man sich in einem Kinderzimmer befindet, das ehemalige Zimmer des Kindes. Die Tür schließt sich. Kurz Ruhe. Dann hört man draußen wie jemand/etwas nach oben kommt. Man hört wie es sich der Tür nähert. Es klopft an der Tür und die Tür wird von außen aufgeschlagen und das Monster kommt wieder auf den Spieler zu. Der muss die Augen schließen und warten bis der Herzschlag langsamer wird. Dann hört man eine Stimme “Hey, it’s me, everything is okay.” 
 
 ## 3. Technical Design Document:
 
@@ -73,7 +73,7 @@ Um mit Objekten bewusst interagieren zu können muss man sie ansehen und Interak
 * Allgemeine Blickrichtung
 * Falls kein Eyetracking vorhanden:
 Bereich um Bildmittelpunkt für Interaktion und das Auslösen von Skripten verwenden
-Links/Rechtsklick: Ersatz für Eyetracker zum Schließen und Öffnen der Augen
+Links/Rechtsklick: Ersatz für Eyetracker zum Schließen und Öffnen der Augen (Rechte Maustaste ist für Augen öffnen/schließen, Linke Maustaste ist für Interaktion mit Gegenständen)
 
 **Tastatur:**
 * WASD plus Leertase, Klassische First Person Steuerung mit Laufen und Springen
@@ -102,4 +102,5 @@ unaufgeräumt
 **Optische Filter:**
 * leichtes Rauschen/schmutziger Film Effekt (subtil)
 * Taschenlampe
-* Optische Verzerrungen (Brennweitenveränderung suggeriert Schwindelgefühl, Vertigo-Effekt beim Durchlaufen des Gangs)
+
+**Mood:**
