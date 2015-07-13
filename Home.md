@@ -104,15 +104,20 @@ unaufgeräumt
 * Taschenlampe
 
 **Mood:**
-Flur:
+
+* Flur:
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/FlurMood.jpg)
-Schlafzimmer:
+
+* Schlafzimmer:
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/BedroomMood.jpg)
-Kinderzimmer:
+
+* Kinderzimmer:
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/ChildroomMood.jpg)
-Bilder an Wänden:
+
+* Bilder an Wänden:
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/PicturesMood.jpg)
-Monster:
+
+* Monster:
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/Slenderman.jpg)
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/MamaMood.jpg)
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/MonsterMood.jpg)
