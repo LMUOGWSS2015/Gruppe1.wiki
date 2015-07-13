@@ -47,27 +47,29 @@ Jump Scare wenn man die Augen öffnet
 
 **Story:**
 
-Wir spielen eine Frau, die nachts in ihrem Schlafzimmer aufwacht. Als Einführung weißer Text auf Schwarz: “I woke up that night and my husband was gone. I did not know why. I was angry that he suddenly left me alone… I was scared.”  
+Man spielt eine Frau, die nachts in ihrem Schlafzimmer aufwacht. Als Einführung weißer Text auf Schwarz: 
+“I woke up that night and my husband was gone. I did not know why. I was angry that he suddenly left me alone… I was scared.”
 Im Schlafzimmer sieht man sich um, neben dem Bett liegt ihr Handy das blinkt. Man kann darauf zugehen und es benutzen, eine Nachricht von ihm wird eingeblendet.
 “I had to get out a bit, this place is driving me crazy.”
 Man sieht sich etwas im Schlafzimmer um. Hier wird dem Spieler erklärt, wie er das Monster verschwinden lassen kann. Eine Spinne seilt sich von der Decke ab, der Spieler soll seine Augen schließen. Wenn er sie lang genug geschlossen hält, ist die Spinne verschwunden.
 
-Der Spieler geht dann auf den Flur. Er sieht im Flur eine Puppe vor dem Badezimmer stehen und folgt ihr. Er fängt an die Wohnung zu erkunden. Dort entdeckt er, dass es ein verschlossenes Zimmer gibt. Im Laufe des Spiels entdeckt der Spieler Hinweise, die im ganzen Haus verteilt sind. Diese Hinweise führen ihn zu dem Schlüssel des verschlossenen Raumes. Während des Spielverlaufs begegnet ihm ein “Monster”, welches ihn töten kann. Der Spieler kann, wie zuvor gelernt, überleben indem er die Augen lang genug geschlossen hält.
+Wenn der Spieler den Flur betritt, sieht er eine Puppe vor dem Badezimmer stehen und kann ihr folgen. Dabei entdeckt er kleine Hinweise. Er fängt dadurch an die Wohnung zu erkunden. Dabei entdeckt er auch, dass es ein verschlossenes Zimmer gibt. Die Hinweise führen ihn zu dem Schlüssel des verschlossenen Raumes. Während des Spielverlaufs begegnet ihm ein “Monster”, welches ihn töten kann. Der Spieler kann, wie zuvor gelernt, überleben indem er die Augen lang genug geschlossen hält.
 
-Nachdem alle Hinweise gesammelt wurden, kann nun die bisher verschlossene Tür geöffnet werden. Beim Hineinkommen sieht man die Puppe am Fensterbrett, dahinter eine Stuhl, mit dem sie hochgeklettert ist. Hinter ihr sieht man die nächtliche Stadt. Die Puppe fällt aus dem Fenster und man hört ein Kindergeschrei. Man erkennt, dass man sich in einem Kinderzimmer befindet, das ehemalige Zimmer des Kindes. Die Tür schließt sich. Kurz Ruhe. Dann hört man draußen wie jemand/etwas nach oben kommt. Man hört wie es sich der Tür nähert. Es klopft an der Tür und die Tür wird von außen aufgeschlagen und das Monster kommt wieder auf den Spieler zu. Der muss die Augen schließen und warten bis der Herzschlag langsamer wird. Dann hört man eine Stimme “Hey, it’s me, everything is okay.” 
+Nachdem alle Hinweise gesammelt wurden, kann nun die bisher verschlossene Tür geöffnet werden. Beim Hineinkommen sieht man die Puppe am Fensterbrett, dahinter eine Stuhl, mit dem sie hochklettert. Hinter ihr sieht man die nächtliche Stadt. Die Puppe fällt aus dem Fenster und man hört ein Kindergeschrei. Man erkennt, dass man sich in einem Kinderzimmer befindet, das ehemalige Zimmer des Kindes. Die Tür schließt sich. Kurz Ruhe. Dann hört man draußen wie jemand/etwas nach oben kommt. Man hört wie es sich der Tür langsam nähert. Es hämmert an der Tür und die Tür wird von außen plötzlich aufgeschlagen und das Monster kommt wieder auf den Spieler zu. Der muss die Augen schließen und warten bis der Herzschlag langsamer wird. Dann hört man die Stimme des Ehemannes: “Relax, you're hallucinating! It's just me, everything is alright.” 
 
 ## 3. Technical Design Document:
 
 ### Interaktionsgeräte: 
 
 **Eye-Tracker:**
+
 Augen bewusst schließen im **Monster-Modus**:
-geöffnete Augen lassen das Monster immer näher kommen bis man stirbt
-geschlossene Augen verhindern ein “sterben” des Spielers und Monster entfernt sich wieder langsam bzw. ist nach einer gewissen Zeit verschwunden
-zu früh geöffnete Augen lösen aus, dass das Monster plötzlich vor einem steht, schreit und man stirbt
-Blickpunkt löst Skript aus (z.B. Blick in ein kleines Loch in der Wand, löst aus, dass eine Kakerlake rausläuft)
-Bildbewegungen/-manipulationen im Peripheriebereich des Blickes (z.B. Schatten huscht vorbei, Bilder an der Wand werden mit Fratzen ausgetauscht falls in der Peripherie, werden aber wieder normal wenn der Spieler direkt darauf blickt. Bildet sich der Spieler das nur ein?)
-Um mit Objekten bewusst interagieren zu können muss man sie ansehen und Interaktionstaste drücken (Beispielsweise Tür öffnen)
+* geöffnete Augen lassen das Monster immer näher kommen bis man stirbt
+* geschlossene Augen verhindern ein “sterben” des Spielers und Monster entfernt sich wieder langsam bzw. ist nach einer gewissen Zeit verschwunden
+* zu früh geöffnete Augen lösen aus, dass das Monster plötzlich vor einem steht und man stirbt
+* Blickpunkt löst Skript aus (z.B. Blick in ein kleines Loch in der Wand, löst aus, dass eine Kakerlake rausläuft)
+* Bildbewegungen/-manipulationen im Peripheriebereich des Blickes (z.B. Bilder an der Wand werden mit Fratzen ausgetauscht falls in der Peripherie, werden aber wieder normal wenn der Spieler direkt darauf blickt. Bildet sich der Spieler das nur ein?)
+* Um mit Objekten bewusst interagieren zu können muss man sie ansehen und Interaktionstaste (linke Maustaste) drücken (Beispielsweise Tür öffnen)
 
 **Maus:**
 * Allgemeine Blickrichtung
@@ -76,9 +78,8 @@ Bereich um Bildmittelpunkt für Interaktion und das Auslösen von Skripten verwe
 Links/Rechtsklick: Ersatz für Eyetracker zum Schließen und Öffnen der Augen (Rechte Maustaste ist für Augen öffnen/schließen, Linke Maustaste ist für Interaktion mit Gegenständen)
 
 **Tastatur:**
-* WASD plus Leertase, Klassische First Person Steuerung mit Laufen und Springen
+* WASD plus Leertase, Klassische First Person Steuerung (Laufen und Springen deaktiviert, da diese Funktionen im Spiel unnötig sind)
 * Benutzen
-* Optional: Ducken
 
 **Optional: Gamepad**
 
@@ -88,11 +89,8 @@ Links/Rechtsklick: Ersatz für Eyetracker zum Schließen und Öffnen der Augen (
 **3D Spiel, First Person**
 
 **Look des Levels:**
-* Wir befinden uns in dem Haus einer Familie 
-nachts
-* Durchschnittliche Möbel, nicht rustikal oder sehr modern, Familie normalverdienend
-der Spieler wohnt hier, kein verlassenes Haus
-unaufgeräumt
+* Wir befinden uns nachts in einem Familienhaus
+* Durchschnittliche Möbel, nicht rustikal oder sehr modern, Familie normalverdienend, der Spieler wohnt hier, kein verlassenes Haus, unaufgeräumt
 * Allgemein düster, vereinzelte Lichtinseln
 * Tapeten mit Mustern, teilweise verschimmelt
 * Vorherrschende Farben: Grünblau und Orange
