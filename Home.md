@@ -104,4 +104,4 @@ unaufgeräumt
 * Taschenlampe
 
 **Mood:**
-![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/Flur.jpg)
+![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/FlurMood.jpg)
