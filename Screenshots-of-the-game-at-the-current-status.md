@@ -47,7 +47,7 @@
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/Wohnzimmer03.png)
 
 *Version 2:
-![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/Wohnzimmer03.png))
+![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/13.07.2015/wohnzimmer.bmp)
 
 ### Child's Room:
 * Version 1:
@@ -57,6 +57,7 @@
 
 * Version 2:
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/13.07.2015/kinderzimmer.bmp)
+
 ### Hint:
 * Version 1:
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/Hint01.png)
@@ -64,5 +65,9 @@
 * Version 2:
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/13.07.2015/hinweis.bmp)
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/13.07.2015/hinweise.bmp)
+
 ### Key:
-![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/Hint01.png)
+![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/13.07.2015/wohnzimmer.bmp)
+
+### Monster:
+![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/13.07.2015/monster.bmp)
