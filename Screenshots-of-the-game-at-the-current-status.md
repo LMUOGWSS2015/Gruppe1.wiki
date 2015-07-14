@@ -1,6 +1,7 @@
 ## Screenshots (09.06.2015):
 
 ### Main Menu:
+![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/13.07.2015/StartMenu.JPG)
 
 ### Pause Menu:
 * Version 1:
@@ -32,22 +33,36 @@
 
 *Version 2:
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/13.07.2015/flur1.bmp)
+![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/13.07.2015/flur2.bmp)
+
 ### Kitchen:
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/Kitchen01.png)
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/Kitchen02.png)
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/Kitchen03.png)
 
 ### Living Room:
+*Version 1:
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/Wohnzimmer01.png)
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/Wohnzimmer02.png)
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/Wohnzimmer03.png)
 
+*Version 2:
+![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/Wohnzimmer03.png))
+
 ### Child's Room:
+* Version 1:
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/Kinderzimmer01.png)
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/Kinderzimmer02.png)
+![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/Interaktion01.png)
 
+* Version 2:
+![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/13.07.2015/kinderzimmer.bmp)
 ### Hint:
+* Version 1:
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/Hint01.png)
 
-### Child's Room:
-![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/Interaktion01.png)
+* Version 2:
+![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/13.07.2015/hinweis.bmp)
+![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/13.07.2015/hinweise.bmp)
+### Key:
+![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/Hint01.png)
