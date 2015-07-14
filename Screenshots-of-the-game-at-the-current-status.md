@@ -19,8 +19,12 @@
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/13.07.2015/ExitMenu.JPG)
 
 ### Bedroom:
+* Version 1:
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/Schlafzimmer01.png)
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/Schlafzimmer02.png)
+
+* Version 2:
+![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/13.07.2015/Schlafzimmer2.JPG)
 
 ### Bathroom:
 * Version 1:
