@@ -12,7 +12,11 @@
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/13.07.2015/mainmenu.bmp)
 
 ### Exit Menu:
+* Version 1:
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/ExitMenu.png)
+
+* Version 2:
+![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/13.07.2015/ExitMenu.JPG)
 
 ### Bedroom:
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/Schlafzimmer01.png)
