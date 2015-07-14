@@ -67,7 +67,7 @@
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/13.07.2015/hinweise.bmp)
 
 ### Key:
-![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/13.07.2015/wohnzimmer.bmp)
+![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/13.07.2015/wohnzimmer.bmp)
 
 ### Monster:
-![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/13.07.2015/monster.bmp)
+![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/13.07.2015/monster.bmp)
