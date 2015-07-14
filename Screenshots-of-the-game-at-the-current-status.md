@@ -3,8 +3,12 @@
 ### Main Menu:
 
 ### Pause Menu:
+* Version 1:
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/PauseMenu01.png)
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/PauseMenu02.png)
+
+* Version 2:
+![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/13.07.2015/mainmenu.bmp)
 
 ### Exit Menu:
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/ExitMenu.png)
@@ -14,12 +18,20 @@
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/Schlafzimmer02.png)
 
 ### Bathroom:
+* Version 1:
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/Bad01.png)
 
+*Version 2:
+![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/13.07.2015/bad.bmp
+)
+
 ### Corridor:
+*Version 1:
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/Flur01.png)
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/Flur02.png)
 
+*Version 2:
+![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/13.07.2015/flur1.bmp)
 ### Kitchen:
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/Kitchen01.png)
 ![](https://github.com/LMUOGWSS2015/Gruppe1/blob/master/Project_Gruppe1/Screenshots/Kitchen02.png)
