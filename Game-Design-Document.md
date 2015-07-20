@@ -2,7 +2,7 @@
 Inga Brehm, Benjamin Eder, Jens Fakesch, Christian Guerrero,  
 Xaver Loeffelholz, Mai-Anh Nguyen, Bianka Roppelt 
 
-Fertiges Spiel hier runterladen: https://drive.google.com/folderview?id=0BwwfW9jwaaXrRWdYODdoQTA2TzQ&usp=sharing
+Fertiges Spiel hier runterladen: https://drive.google.com/folderview?id=0BwwfW9jwaaXrRWdYODdoQTA2TzQ&usp=sharing#list
 
 Musik: Dominik Aschenbrenner
 
